@@ -1,0 +1,865 @@
+scenario,client,horizon_h,m,method,group,test_mse,test_mae,test_mape
+SC3,bma,1,0,FedProx 0.1,Central Bangkok,9.962,2.305,7.58
+SC3,bma,1,0,FedProx 0.1,Eastern Bangkok,14.454,2.72,7.95
+SC3,bma,1,0,FedProx 0.1,Northern Bangkok,18.86,3.201,9.144
+SC3,bma,1,0,FedProx 0.1,Northern Thonburi,9.87,2.311,7.829
+SC3,bma,1,0,FedProx 0.1,Southern Bangkok,10.347,2.287,6.84
+SC3,bma,1,0,FedProx 0.1,Southern Thonburi,11.989,2.498,8.306
+SC3,bma,1,0,Local,Central Bangkok,10.119,2.319,7.583
+SC3,bma,1,0,Local,Eastern Bangkok,14.115,2.681,7.76
+SC3,bma,1,0,Local,Northern Bangkok,19.22,3.118,8.789
+SC3,bma,1,0,Local,Northern Thonburi,9.961,2.31,7.74
+SC3,bma,1,0,Local,Southern Bangkok,10.966,2.34,6.947
+SC3,bma,1,0,Local,Southern Thonburi,12.504,2.513,8.259
+SC3,bma,1,1,FedProx 0.1,Central Bangkok,9.157,2.223,7.44
+SC3,bma,1,1,FedProx 0.1,Eastern Bangkok,14.377,2.697,8.012
+SC3,bma,1,1,FedProx 0.1,Northern Bangkok,15.241,2.831,8.202
+SC3,bma,1,1,FedProx 0.1,Northern Thonburi,9.685,2.299,7.967
+SC3,bma,1,1,FedProx 0.1,Southern Bangkok,9.695,2.17,6.445
+SC3,bma,1,1,FedProx 0.1,Southern Thonburi,11.07,2.386,7.977
+SC3,bma,1,1,Local,Central Bangkok,8.602,2.172,7.34
+SC3,bma,1,1,Local,Eastern Bangkok,13.908,2.639,7.699
+SC3,bma,1,1,Local,Northern Bangkok,13.687,2.64,7.529
+SC3,bma,1,1,Local,Northern Thonburi,9.317,2.272,7.892
+SC3,bma,1,1,Local,Southern Bangkok,9.578,2.143,6.383
+SC3,bma,1,1,Local,Southern Thonburi,11.13,2.378,8.064
+SC3,bma,1,2,FedProx 0.1,Central Bangkok,8.401,2.13,7.197
+SC3,bma,1,2,FedProx 0.1,Eastern Bangkok,14.186,2.664,7.925
+SC3,bma,1,2,FedProx 0.1,Northern Bangkok,17.002,3.004,8.582
+SC3,bma,1,2,FedProx 0.1,Northern Thonburi,10.071,2.369,8.316
+SC3,bma,1,2,FedProx 0.1,Southern Bangkok,10.031,2.199,6.452
+SC3,bma,1,2,FedProx 0.1,Southern Thonburi,11.078,2.386,8.038
+SC3,bma,1,2,Local,Central Bangkok,7.983,2.105,7.262
+SC3,bma,1,2,Local,Eastern Bangkok,13.79,2.61,7.631
+SC3,bma,1,2,Local,Northern Bangkok,16.13,2.89,8.116
+SC3,bma,1,2,Local,Northern Thonburi,9.464,2.307,8.062
+SC3,bma,1,2,Local,Southern Bangkok,10.014,2.181,6.387
+SC3,bma,1,2,Local,Southern Thonburi,11.482,2.453,8.501
+SC3,bma,1,3,FedProx 0.1,Central Bangkok,8.377,2.119,7.08
+SC3,bma,1,3,FedProx 0.1,Eastern Bangkok,14.175,2.661,7.854
+SC3,bma,1,3,FedProx 0.1,Northern Bangkok,16.872,2.987,8.562
+SC3,bma,1,3,FedProx 0.1,Northern Thonburi,9.005,2.24,7.888
+SC3,bma,1,3,FedProx 0.1,Southern Bangkok,9.875,2.182,6.43
+SC3,bma,1,3,FedProx 0.1,Southern Thonburi,11.27,2.414,8.186
+SC3,bma,1,3,Local,Central Bangkok,7.778,2.061,7.013
+SC3,bma,1,3,Local,Eastern Bangkok,13.722,2.604,7.564
+SC3,bma,1,3,Local,Northern Bangkok,15.336,2.804,7.911
+SC3,bma,1,3,Local,Northern Thonburi,8.827,2.238,7.905
+SC3,bma,1,3,Local,Southern Bangkok,9.556,2.13,6.288
+SC3,bma,1,3,Local,Southern Thonburi,11.73,2.504,8.716
+SC3,bma,1,4,FedProx 0.1,Central Bangkok,7.97,2.076,6.984
+SC3,bma,1,4,FedProx 0.1,Eastern Bangkok,14.286,2.673,7.872
+SC3,bma,1,4,FedProx 0.1,Northern Bangkok,17.446,3.05,8.719
+SC3,bma,1,4,FedProx 0.1,Northern Thonburi,9.118,2.256,7.95
+SC3,bma,1,4,FedProx 0.1,Southern Bangkok,9.955,2.179,6.401
+SC3,bma,1,4,FedProx 0.1,Southern Thonburi,11.192,2.404,8.139
+SC3,bma,1,4,Local,Central Bangkok,7.386,2.018,6.934
+SC3,bma,1,4,Local,Eastern Bangkok,13.76,2.609,7.569
+SC3,bma,1,4,Local,Northern Bangkok,15.495,2.811,7.91
+SC3,bma,1,4,Local,Northern Thonburi,8.832,2.226,7.852
+SC3,bma,1,4,Local,Southern Bangkok,9.517,2.11,6.194
+SC3,bma,1,4,Local,Southern Thonburi,11.567,2.482,8.616
+SC3,bma,1,5,FedProx 0.1,Central Bangkok,8.02,2.074,6.886
+SC3,bma,1,5,FedProx 0.1,Eastern Bangkok,14.272,2.674,7.846
+SC3,bma,1,5,FedProx 0.1,Northern Bangkok,18.398,3.136,8.932
+SC3,bma,1,5,FedProx 0.1,Northern Thonburi,9.09,2.242,7.87
+SC3,bma,1,5,FedProx 0.1,Southern Bangkok,10.178,2.204,6.436
+SC3,bma,1,5,FedProx 0.1,Southern Thonburi,11.23,2.404,8.105
+SC3,bma,1,5,Local,Central Bangkok,7.407,2.012,6.852
+SC3,bma,1,5,Local,Eastern Bangkok,13.75,2.614,7.576
+SC3,bma,1,5,Local,Northern Bangkok,16.554,2.907,8.156
+SC3,bma,1,5,Local,Northern Thonburi,8.554,2.175,7.626
+SC3,bma,1,5,Local,Southern Bangkok,9.651,2.115,6.167
+SC3,bma,1,5,Local,Southern Thonburi,11.502,2.464,8.485
+SC3,bma,6,0,FedProx 0.1,Central Bangkok,45.781,4.678,15.004
+SC3,bma,6,0,FedProx 0.1,Eastern Bangkok,65.325,5.514,15.866
+SC3,bma,6,0,FedProx 0.1,Northern Bangkok,71.456,5.928,17.228
+SC3,bma,6,0,FedProx 0.1,Northern Thonburi,45.983,4.593,15.315
+SC3,bma,6,0,FedProx 0.1,Southern Bangkok,49.484,4.756,13.928
+SC3,bma,6,0,FedProx 0.1,Southern Thonburi,49.012,4.801,15.702
+SC3,bma,6,0,Local,Central Bangkok,47.762,4.731,15.231
+SC3,bma,6,0,Local,Eastern Bangkok,65.079,5.405,16.145
+SC3,bma,6,0,Local,Northern Bangkok,77.119,6.105,17.348
+SC3,bma,6,0,Local,Northern Thonburi,45.818,4.651,15.576
+SC3,bma,6,0,Local,Southern Bangkok,50.915,4.772,13.975
+SC3,bma,6,0,Local,Southern Thonburi,48.398,4.876,16.334
+SC3,bma,6,1,FedProx 0.1,Central Bangkok,43.873,4.591,15.058
+SC3,bma,6,1,FedProx 0.1,Eastern Bangkok,63.591,5.352,15.724
+SC3,bma,6,1,FedProx 0.1,Northern Bangkok,67.817,5.834,16.538
+SC3,bma,6,1,FedProx 0.1,Northern Thonburi,48.068,4.727,16.015
+SC3,bma,6,1,FedProx 0.1,Southern Bangkok,46.956,4.616,13.382
+SC3,bma,6,1,FedProx 0.1,Southern Thonburi,47.703,4.682,15.254
+SC3,bma,6,1,Local,Central Bangkok,44.165,4.618,15.311
+SC3,bma,6,1,Local,Eastern Bangkok,70.1,5.678,17.261
+SC3,bma,6,1,Local,Northern Bangkok,64.726,5.564,15.603
+SC3,bma,6,1,Local,Northern Thonburi,47.119,4.827,16.66
+SC3,bma,6,1,Local,Southern Bangkok,47.594,4.621,13.285
+SC3,bma,6,1,Local,Southern Thonburi,46.895,4.824,16.162
+SC3,bma,6,2,FedProx 0.1,Central Bangkok,42.417,4.499,14.805
+SC3,bma,6,2,FedProx 0.1,Eastern Bangkok,63.413,5.334,15.619
+SC3,bma,6,2,FedProx 0.1,Northern Bangkok,71.918,6.073,16.989
+SC3,bma,6,2,FedProx 0.1,Northern Thonburi,47.405,4.702,16.038
+SC3,bma,6,2,FedProx 0.1,Southern Bangkok,50.166,4.799,13.717
+SC3,bma,6,2,FedProx 0.1,Southern Thonburi,48.3,4.701,15.503
+SC3,bma,6,2,Local,Central Bangkok,41.56,4.568,15.554
+SC3,bma,6,2,Local,Eastern Bangkok,72.801,5.75,17.499
+SC3,bma,6,2,Local,Northern Bangkok,71.231,5.872,16.124
+SC3,bma,6,2,Local,Northern Thonburi,48.03,4.834,16.604
+SC3,bma,6,2,Local,Southern Bangkok,49.971,4.732,13.544
+SC3,bma,6,2,Local,Southern Thonburi,47.961,4.924,16.819
+SC3,bma,6,3,FedProx 0.1,Central Bangkok,42.208,4.467,14.531
+SC3,bma,6,3,FedProx 0.1,Eastern Bangkok,62.718,5.321,15.46
+SC3,bma,6,3,FedProx 0.1,Northern Bangkok,71.368,6.036,16.935
+SC3,bma,6,3,FedProx 0.1,Northern Thonburi,45.513,4.573,15.507
+SC3,bma,6,3,FedProx 0.1,Southern Bangkok,49.099,4.714,13.559
+SC3,bma,6,3,FedProx 0.1,Southern Thonburi,48.332,4.718,15.717
+SC3,bma,6,3,Local,Central Bangkok,40.162,4.468,15.027
+SC3,bma,6,3,Local,Eastern Bangkok,68.044,5.53,16.627
+SC3,bma,6,3,Local,Northern Bangkok,70.233,5.785,16.086
+SC3,bma,6,3,Local,Northern Thonburi,45.613,4.694,16.103
+SC3,bma,6,3,Local,Southern Bangkok,47.496,4.621,13.36
+SC3,bma,6,3,Local,Southern Thonburi,49.089,4.987,17.079
+SC3,bma,6,4,FedProx 0.1,Central Bangkok,40.512,4.384,14.332
+SC3,bma,6,4,FedProx 0.1,Eastern Bangkok,62.534,5.305,15.431
+SC3,bma,6,4,FedProx 0.1,Northern Bangkok,72.622,6.096,17.102
+SC3,bma,6,4,FedProx 0.1,Northern Thonburi,44.769,4.544,15.468
+SC3,bma,6,4,FedProx 0.1,Southern Bangkok,49.27,4.72,13.636
+SC3,bma,6,4,FedProx 0.1,Southern Thonburi,47.915,4.693,15.696
+SC3,bma,6,4,Local,Central Bangkok,39.33,4.419,14.858
+SC3,bma,6,4,Local,Eastern Bangkok,66.725,5.5,16.505
+SC3,bma,6,4,Local,Northern Bangkok,71.494,5.822,16.153
+SC3,bma,6,4,Local,Northern Thonburi,43.443,4.568,15.612
+SC3,bma,6,4,Local,Southern Bangkok,48.018,4.637,13.446
+SC3,bma,6,4,Local,Southern Thonburi,48.756,4.924,16.726
+SC3,bma,6,5,FedProx 0.1,Central Bangkok,40.349,4.362,14.114
+SC3,bma,6,5,FedProx 0.1,Eastern Bangkok,61.936,5.269,15.283
+SC3,bma,6,5,FedProx 0.1,Northern Bangkok,73.966,6.182,17.299
+SC3,bma,6,5,FedProx 0.1,Northern Thonburi,45.117,4.537,15.349
+SC3,bma,6,5,FedProx 0.1,Southern Bangkok,49.76,4.76,13.676
+SC3,bma,6,5,FedProx 0.1,Southern Thonburi,48.125,4.705,15.671
+SC3,bma,6,5,Local,Central Bangkok,38.466,4.369,14.568
+SC3,bma,6,5,Local,Eastern Bangkok,66.631,5.466,16.346
+SC3,bma,6,5,Local,Northern Bangkok,73.716,5.904,16.218
+SC3,bma,6,5,Local,Northern Thonburi,42.736,4.491,15.147
+SC3,bma,6,5,Local,Southern Bangkok,47.99,4.653,13.505
+SC3,bma,6,5,Local,Southern Thonburi,48.727,4.931,16.719
+SC3,bma,24,0,FedProx 0.1,Central Bangkok,75.236,6.349,21.198
+SC3,bma,24,0,FedProx 0.1,Eastern Bangkok,122.027,7.829,23.04
+SC3,bma,24,0,FedProx 0.1,Northern Bangkok,125.017,8.235,22.916
+SC3,bma,24,0,FedProx 0.1,Northern Thonburi,78.959,6.45,22.148
+SC3,bma,24,0,FedProx 0.1,Southern Bangkok,91.411,6.746,19.872
+SC3,bma,24,0,FedProx 0.1,Southern Thonburi,84.645,6.662,22.312
+SC3,bma,24,0,Local,Central Bangkok,79.267,6.532,22.019
+SC3,bma,24,0,Local,Eastern Bangkok,137.348,8.282,24.145
+SC3,bma,24,0,Local,Northern Bangkok,128.635,8.169,23.063
+SC3,bma,24,0,Local,Northern Thonburi,81.394,6.549,22.797
+SC3,bma,24,0,Local,Southern Bangkok,98.422,7.015,20.489
+SC3,bma,24,0,Local,Southern Thonburi,85.57,6.788,23.414
+SC3,bma,24,1,FedProx 0.1,Central Bangkok,72.399,6.241,20.978
+SC3,bma,24,1,FedProx 0.1,Eastern Bangkok,120.604,7.75,22.854
+SC3,bma,24,1,FedProx 0.1,Northern Bangkok,116.579,7.89,22.251
+SC3,bma,24,1,FedProx 0.1,Northern Thonburi,81.769,6.596,22.968
+SC3,bma,24,1,FedProx 0.1,Southern Bangkok,88.734,6.603,19.18
+SC3,bma,24,1,FedProx 0.1,Southern Thonburi,84.025,6.656,22.624
+SC3,bma,24,1,Local,Central Bangkok,77.063,6.549,22.633
+SC3,bma,24,1,Local,Eastern Bangkok,127.601,7.96,23.548
+SC3,bma,24,1,Local,Northern Bangkok,129.78,8.041,22.302
+SC3,bma,24,1,Local,Northern Thonburi,87.247,6.948,24.245
+SC3,bma,24,1,Local,Southern Bangkok,102.758,7.15,20.747
+SC3,bma,24,1,Local,Southern Thonburi,84.811,6.761,23.339
+SC3,bma,24,2,FedProx 0.1,Central Bangkok,72.697,6.243,20.951
+SC3,bma,24,2,FedProx 0.1,Eastern Bangkok,125.038,7.924,23.498
+SC3,bma,24,2,FedProx 0.1,Northern Bangkok,119.407,8.01,22.314
+SC3,bma,24,2,FedProx 0.1,Northern Thonburi,81.766,6.631,23.357
+SC3,bma,24,2,FedProx 0.1,Southern Bangkok,92.138,6.705,19.29
+SC3,bma,24,2,FedProx 0.1,Southern Thonburi,84.748,6.712,23.12
+SC3,bma,24,2,Local,Central Bangkok,78.394,6.607,22.832
+SC3,bma,24,2,Local,Eastern Bangkok,127.642,8.032,23.869
+SC3,bma,24,2,Local,Northern Bangkok,135.068,8.131,22.219
+SC3,bma,24,2,Local,Northern Thonburi,88.892,7.029,24.742
+SC3,bma,24,2,Local,Southern Bangkok,95.564,6.909,19.938
+SC3,bma,24,2,Local,Southern Thonburi,84.265,6.806,23.816
+SC3,bma,24,3,FedProx 0.1,Central Bangkok,72.468,6.22,20.729
+SC3,bma,24,3,FedProx 0.1,Eastern Bangkok,125.332,7.939,23.428
+SC3,bma,24,3,FedProx 0.1,Northern Bangkok,116.965,7.917,22.178
+SC3,bma,24,3,FedProx 0.1,Northern Thonburi,79.998,6.519,22.695
+SC3,bma,24,3,FedProx 0.1,Southern Bangkok,91.283,6.651,19.121
+SC3,bma,24,3,FedProx 0.1,Southern Thonburi,87.003,6.846,23.878
+SC3,bma,24,3,Local,Central Bangkok,76.17,6.491,22.315
+SC3,bma,24,3,Local,Eastern Bangkok,124.882,7.963,23.544
+SC3,bma,24,3,Local,Northern Bangkok,126.817,8.022,22.42
+SC3,bma,24,3,Local,Northern Thonburi,84.422,6.792,23.793
+SC3,bma,24,3,Local,Southern Bangkok,98.021,6.992,20.248
+SC3,bma,24,3,Local,Southern Thonburi,86.858,6.919,24.264
+SC3,bma,24,4,FedProx 0.1,Central Bangkok,72.086,6.195,20.641
+SC3,bma,24,4,FedProx 0.1,Eastern Bangkok,123.62,7.902,23.266
+SC3,bma,24,4,FedProx 0.1,Northern Bangkok,118.59,7.992,22.325
+SC3,bma,24,4,FedProx 0.1,Northern Thonburi,80.332,6.542,22.874
+SC3,bma,24,4,FedProx 0.1,Southern Bangkok,91.993,6.685,19.224
+SC3,bma,24,4,FedProx 0.1,Southern Thonburi,86.637,6.824,23.808
+SC3,bma,24,4,Local,Central Bangkok,78.066,6.602,22.823
+SC3,bma,24,4,Local,Eastern Bangkok,124.032,7.921,23.398
+SC3,bma,24,4,Local,Northern Bangkok,127.163,8.03,22.43
+SC3,bma,24,4,Local,Northern Thonburi,82.972,6.736,23.668
+SC3,bma,24,4,Local,Southern Bangkok,97.558,6.979,20.23
+SC3,bma,24,4,Local,Southern Thonburi,86.325,6.895,24.196
+SC3,bma,24,5,FedProx 0.1,Central Bangkok,72.014,6.195,20.59
+SC3,bma,24,5,FedProx 0.1,Eastern Bangkok,123.763,7.92,23.219
+SC3,bma,24,5,FedProx 0.1,Northern Bangkok,119.757,8.035,22.364
+SC3,bma,24,5,FedProx 0.1,Northern Thonburi,80.712,6.55,22.814
+SC3,bma,24,5,FedProx 0.1,Southern Bangkok,93.522,6.747,19.346
+SC3,bma,24,5,FedProx 0.1,Southern Thonburi,86.497,6.798,23.554
+SC3,bma,24,5,Local,Central Bangkok,76.483,6.504,22.223
+SC3,bma,24,5,Local,Eastern Bangkok,126.606,7.964,23.425
+SC3,bma,24,5,Local,Northern Bangkok,130.533,8.145,22.609
+SC3,bma,24,5,Local,Northern Thonburi,83.296,6.744,23.53
+SC3,bma,24,5,Local,Southern Bangkok,98.579,6.982,20.077
+SC3,bma,24,5,Local,Southern Thonburi,86.127,6.908,24.299
+SC3,openaq,1,0,FedProx 0.1,Central Bangkok,1.409,0.88,3.328
+SC3,openaq,1,0,FedProx 0.1,Eastern Bangkok,2.53,1.068,3.392
+SC3,openaq,1,0,FedProx 0.1,Northern Bangkok,4.012,1.531,4.556
+SC3,openaq,1,0,FedProx 0.1,Northern Thonburi,3.589,1.272,3.954
+SC3,openaq,1,0,FedProx 0.1,Southern Bangkok,2.144,1.111,3.495
+SC3,openaq,1,0,FedProx 0.1,Southern Thonburi,1.92,0.979,3.189
+SC3,openaq,1,0,Local,Central Bangkok,1.368,0.805,2.769
+SC3,openaq,1,0,Local,Eastern Bangkok,2.977,1.042,3.156
+SC3,openaq,1,0,Local,Northern Bangkok,2.877,1.106,3.19
+SC3,openaq,1,0,Local,Northern Thonburi,4.634,1.438,4.258
+SC3,openaq,1,0,Local,Southern Bangkok,2.834,1.116,3.258
+SC3,openaq,1,0,Local,Southern Thonburi,5.109,1.419,4.388
+SC3,openaq,1,1,FedProx 0.1,Central Bangkok,1.466,0.902,3.426
+SC3,openaq,1,1,FedProx 0.1,Eastern Bangkok,2.582,1.083,3.674
+SC3,openaq,1,1,FedProx 0.1,Northern Bangkok,4.599,1.653,5.041
+SC3,openaq,1,1,FedProx 0.1,Northern Thonburi,4.144,1.417,4.394
+SC3,openaq,1,1,FedProx 0.1,Southern Bangkok,2.638,1.249,3.798
+SC3,openaq,1,1,FedProx 0.1,Southern Thonburi,1.984,0.992,3.225
+SC3,openaq,1,1,Local,Central Bangkok,3.042,1.13,4.139
+SC3,openaq,1,1,Local,Eastern Bangkok,2.328,0.988,3.185
+SC3,openaq,1,1,Local,Northern Bangkok,2.322,1.028,3.073
+SC3,openaq,1,1,Local,Northern Thonburi,3.753,1.284,3.93
+SC3,openaq,1,1,Local,Southern Bangkok,1.884,0.912,2.777
+SC3,openaq,1,1,Local,Southern Thonburi,1.655,0.941,3.284
+SC3,openaq,1,2,FedProx 0.1,Central Bangkok,1.345,0.859,3.374
+SC3,openaq,1,2,FedProx 0.1,Eastern Bangkok,2.654,1.106,3.729
+SC3,openaq,1,2,FedProx 0.1,Northern Bangkok,4.508,1.667,5.061
+SC3,openaq,1,2,FedProx 0.1,Northern Thonburi,3.964,1.382,4.346
+SC3,openaq,1,2,FedProx 0.1,Southern Bangkok,2.576,1.195,3.586
+SC3,openaq,1,2,FedProx 0.1,Southern Thonburi,1.962,0.974,3.184
+SC3,openaq,1,2,Local,Central Bangkok,1.002,0.744,2.86
+SC3,openaq,1,2,Local,Eastern Bangkok,2.499,0.993,3.178
+SC3,openaq,1,2,Local,Northern Bangkok,2.028,0.982,2.951
+SC3,openaq,1,2,Local,Northern Thonburi,4.028,1.32,4.072
+SC3,openaq,1,2,Local,Southern Bangkok,7.183,1.593,4.708
+SC3,openaq,1,2,Local,Southern Thonburi,1.838,0.997,3.532
+SC3,openaq,1,3,FedProx 0.1,Central Bangkok,1.303,0.857,3.429
+SC3,openaq,1,3,FedProx 0.1,Eastern Bangkok,2.607,1.098,3.721
+SC3,openaq,1,3,FedProx 0.1,Northern Bangkok,4.194,1.581,4.83
+SC3,openaq,1,3,FedProx 0.1,Northern Thonburi,4.145,1.425,4.455
+SC3,openaq,1,3,FedProx 0.1,Southern Bangkok,2.762,1.264,3.767
+SC3,openaq,1,3,FedProx 0.1,Southern Thonburi,2.062,0.995,3.191
+SC3,openaq,1,3,Local,Central Bangkok,1.183,0.832,3.254
+SC3,openaq,1,3,Local,Eastern Bangkok,3.829,1.244,4.089
+SC3,openaq,1,3,Local,Northern Bangkok,9.954,2.197,6.651
+SC3,openaq,1,3,Local,Northern Thonburi,4.106,1.347,4.167
+SC3,openaq,1,3,Local,Southern Bangkok,2.284,0.995,3.016
+SC3,openaq,1,3,Local,Southern Thonburi,4.55,1.401,4.785
+SC3,openaq,1,4,FedProx 0.1,Central Bangkok,1.292,0.855,3.392
+SC3,openaq,1,4,FedProx 0.1,Eastern Bangkok,2.629,1.098,3.689
+SC3,openaq,1,4,FedProx 0.1,Northern Bangkok,4.703,1.688,5.112
+SC3,openaq,1,4,FedProx 0.1,Northern Thonburi,4.002,1.405,4.417
+SC3,openaq,1,4,FedProx 0.1,Southern Bangkok,2.797,1.264,3.742
+SC3,openaq,1,4,FedProx 0.1,Southern Thonburi,2.0,0.985,3.131
+SC3,openaq,1,4,Local,Central Bangkok,1.335,0.898,3.533
+SC3,openaq,1,4,Local,Eastern Bangkok,3.481,1.162,3.686
+SC3,openaq,1,4,Local,Northern Bangkok,4.017,1.288,3.89
+SC3,openaq,1,4,Local,Northern Thonburi,3.918,1.322,4.063
+SC3,openaq,1,4,Local,Southern Bangkok,4.272,1.388,4.13
+SC3,openaq,1,4,Local,Southern Thonburi,1.97,1.006,3.398
+SC3,openaq,1,5,FedProx 0.1,Central Bangkok,1.285,0.847,3.328
+SC3,openaq,1,5,FedProx 0.1,Eastern Bangkok,2.642,1.094,3.651
+SC3,openaq,1,5,FedProx 0.1,Northern Bangkok,4.724,1.684,5.071
+SC3,openaq,1,5,FedProx 0.1,Northern Thonburi,4.027,1.407,4.413
+SC3,openaq,1,5,FedProx 0.1,Southern Bangkok,3.037,1.325,3.901
+SC3,openaq,1,5,FedProx 0.1,Southern Thonburi,2.042,0.995,3.149
+SC3,openaq,1,5,Local,Central Bangkok,1.8,1.022,3.863
+SC3,openaq,1,5,Local,Eastern Bangkok,4.466,1.313,4.115
+SC3,openaq,1,5,Local,Northern Bangkok,10.078,1.773,5.262
+SC3,openaq,1,5,Local,Northern Thonburi,3.69,1.3,3.988
+SC3,openaq,1,5,Local,Southern Bangkok,2.706,1.17,3.537
+SC3,openaq,1,5,Local,Southern Thonburi,2.005,1.04,3.596
+SC3,openaq,6,0,FedProx 0.1,Central Bangkok,7.446,1.978,6.917
+SC3,openaq,6,0,FedProx 0.1,Eastern Bangkok,12.632,2.421,7.415
+SC3,openaq,6,0,FedProx 0.1,Northern Bangkok,12.507,2.581,7.709
+SC3,openaq,6,0,FedProx 0.1,Northern Thonburi,16.65,2.846,8.657
+SC3,openaq,6,0,FedProx 0.1,Southern Bangkok,9.726,2.256,6.689
+SC3,openaq,6,0,FedProx 0.1,Southern Thonburi,9.193,2.175,6.8
+SC3,openaq,6,0,Local,Central Bangkok,6.106,1.723,6.11
+SC3,openaq,6,0,Local,Eastern Bangkok,21.76,2.974,9.388
+SC3,openaq,6,0,Local,Northern Bangkok,10.293,2.253,6.563
+SC3,openaq,6,0,Local,Northern Thonburi,18.992,2.903,8.714
+SC3,openaq,6,0,Local,Southern Bangkok,9.609,2.084,6.298
+SC3,openaq,6,0,Local,Southern Thonburi,5.802,1.709,5.561
+SC3,openaq,6,1,FedProx 0.1,Central Bangkok,7.382,1.943,6.9
+SC3,openaq,6,1,FedProx 0.1,Eastern Bangkok,11.993,2.282,7.152
+SC3,openaq,6,1,FedProx 0.1,Northern Bangkok,15.813,3.047,9.017
+SC3,openaq,6,1,FedProx 0.1,Northern Thonburi,17.782,2.996,9.109
+SC3,openaq,6,1,FedProx 0.1,Southern Bangkok,11.648,2.582,7.589
+SC3,openaq,6,1,FedProx 0.1,Southern Thonburi,8.358,2.071,6.372
+SC3,openaq,6,1,Local,Central Bangkok,5.437,1.682,6.074
+SC3,openaq,6,1,Local,Eastern Bangkok,10.426,2.07,6.407
+SC3,openaq,6,1,Local,Northern Bangkok,14.078,2.594,7.632
+SC3,openaq,6,1,Local,Northern Thonburi,17.871,2.864,8.781
+SC3,openaq,6,1,Local,Southern Bangkok,6.189,1.73,5.106
+SC3,openaq,6,1,Local,Southern Thonburi,4.494,1.562,5.168
+SC3,openaq,6,2,FedProx 0.1,Central Bangkok,6.852,1.878,6.808
+SC3,openaq,6,2,FedProx 0.1,Eastern Bangkok,12.225,2.329,7.268
+SC3,openaq,6,2,FedProx 0.1,Northern Bangkok,15.142,2.969,8.742
+SC3,openaq,6,2,FedProx 0.1,Northern Thonburi,17.092,2.909,8.84
+SC3,openaq,6,2,FedProx 0.1,Southern Bangkok,11.502,2.533,7.349
+SC3,openaq,6,2,FedProx 0.1,Southern Thonburi,8.192,2.041,6.294
+SC3,openaq,6,2,Local,Central Bangkok,7.36,1.924,7.032
+SC3,openaq,6,2,Local,Eastern Bangkok,10.281,2.01,6.126
+SC3,openaq,6,2,Local,Northern Bangkok,7.352,2.001,6.009
+SC3,openaq,6,2,Local,Northern Thonburi,18.407,2.901,8.97
+SC3,openaq,6,2,Local,Southern Bangkok,5.31,1.646,4.951
+SC3,openaq,6,2,Local,Southern Thonburi,4.351,1.558,5.2
+SC3,openaq,6,3,FedProx 0.1,Central Bangkok,6.726,1.894,6.979
+SC3,openaq,6,3,FedProx 0.1,Eastern Bangkok,12.169,2.323,7.289
+SC3,openaq,6,3,FedProx 0.1,Northern Bangkok,14.274,2.856,8.434
+SC3,openaq,6,3,FedProx 0.1,Northern Thonburi,18.031,3.018,9.154
+SC3,openaq,6,3,FedProx 0.1,Southern Bangkok,11.879,2.611,7.602
+SC3,openaq,6,3,FedProx 0.1,Southern Thonburi,7.67,1.969,6.047
+SC3,openaq,6,3,Local,Central Bangkok,5.266,1.683,6.21
+SC3,openaq,6,3,Local,Eastern Bangkok,10.199,2.02,6.22
+SC3,openaq,6,3,Local,Northern Bangkok,8.46,2.09,6.326
+SC3,openaq,6,3,Local,Northern Thonburi,18.596,2.929,8.97
+SC3,openaq,6,3,Local,Southern Bangkok,7.342,1.888,5.468
+SC3,openaq,6,3,Local,Southern Thonburi,4.164,1.51,4.999
+SC3,openaq,6,4,FedProx 0.1,Central Bangkok,6.36,1.854,6.842
+SC3,openaq,6,4,FedProx 0.1,Eastern Bangkok,12.438,2.36,7.372
+SC3,openaq,6,4,FedProx 0.1,Northern Bangkok,15.101,2.943,8.652
+SC3,openaq,6,4,FedProx 0.1,Northern Thonburi,17.809,3.008,9.156
+SC3,openaq,6,4,FedProx 0.1,Southern Bangkok,11.011,2.485,7.226
+SC3,openaq,6,4,FedProx 0.1,Southern Thonburi,7.386,1.943,5.964
+SC3,openaq,6,4,Local,Central Bangkok,7.592,2.043,7.636
+SC3,openaq,6,4,Local,Eastern Bangkok,10.288,2.021,6.18
+SC3,openaq,6,4,Local,Northern Bangkok,6.723,1.859,5.507
+SC3,openaq,6,4,Local,Northern Thonburi,19.527,3.018,9.349
+SC3,openaq,6,4,Local,Southern Bangkok,6.43,1.836,5.418
+SC3,openaq,6,4,Local,Southern Thonburi,6.744,1.878,6.164
+SC3,openaq,6,5,FedProx 0.1,Central Bangkok,6.581,1.874,6.878
+SC3,openaq,6,5,FedProx 0.1,Eastern Bangkok,12.626,2.374,7.396
+SC3,openaq,6,5,FedProx 0.1,Northern Bangkok,15.019,2.913,8.543
+SC3,openaq,6,5,FedProx 0.1,Northern Thonburi,17.768,2.987,9.07
+SC3,openaq,6,5,FedProx 0.1,Southern Bangkok,11.486,2.54,7.341
+SC3,openaq,6,5,FedProx 0.1,Southern Thonburi,7.716,1.986,6.085
+SC3,openaq,6,5,Local,Central Bangkok,5.41,1.728,6.392
+SC3,openaq,6,5,Local,Eastern Bangkok,10.31,2.043,6.234
+SC3,openaq,6,5,Local,Northern Bangkok,7.272,1.97,5.885
+SC3,openaq,6,5,Local,Northern Thonburi,17.488,2.827,8.632
+SC3,openaq,6,5,Local,Southern Bangkok,6.511,1.787,5.248
+SC3,openaq,6,5,Local,Southern Thonburi,10.724,2.166,7.192
+SC3,openaq,24,0,FedProx 0.1,Central Bangkok,24.557,3.644,13.077
+SC3,openaq,24,0,FedProx 0.1,Eastern Bangkok,37.476,4.373,13.568
+SC3,openaq,24,0,FedProx 0.1,Northern Bangkok,38.389,4.669,13.445
+SC3,openaq,24,0,FedProx 0.1,Northern Thonburi,36.629,4.413,13.901
+SC3,openaq,24,0,FedProx 0.1,Southern Bangkok,36.36,4.289,12.162
+SC3,openaq,24,0,FedProx 0.1,Southern Thonburi,30.644,4.064,12.71
+SC3,openaq,24,0,Local,Central Bangkok,28.792,4.005,14.325
+SC3,openaq,24,0,Local,Eastern Bangkok,51.524,5.096,15.344
+SC3,openaq,24,0,Local,Northern Bangkok,45.992,5.04,14.732
+SC3,openaq,24,0,Local,Northern Thonburi,58.793,5.539,17.185
+SC3,openaq,24,0,Local,Southern Bangkok,47.231,5.014,14.512
+SC3,openaq,24,0,Local,Southern Thonburi,34.117,4.19,13.018
+SC3,openaq,24,1,FedProx 0.1,Central Bangkok,23.449,3.604,12.95
+SC3,openaq,24,1,FedProx 0.1,Eastern Bangkok,37.925,4.377,13.514
+SC3,openaq,24,1,FedProx 0.1,Northern Bangkok,35.465,4.472,13.014
+SC3,openaq,24,1,FedProx 0.1,Northern Thonburi,39.484,4.605,14.481
+SC3,openaq,24,1,FedProx 0.1,Southern Bangkok,39.703,4.619,13.031
+SC3,openaq,24,1,FedProx 0.1,Southern Thonburi,27.574,3.866,12.332
+SC3,openaq,24,1,Local,Central Bangkok,30.895,4.241,15.86
+SC3,openaq,24,1,Local,Eastern Bangkok,50.37,4.934,15.065
+SC3,openaq,24,1,Local,Northern Bangkok,44.858,4.938,14.368
+SC3,openaq,24,1,Local,Northern Thonburi,62.929,5.913,18.63
+SC3,openaq,24,1,Local,Southern Bangkok,43.949,4.873,14.021
+SC3,openaq,24,1,Local,Southern Thonburi,29.318,3.865,12.23
+SC3,openaq,24,2,FedProx 0.1,Central Bangkok,23.304,3.577,12.896
+SC3,openaq,24,2,FedProx 0.1,Eastern Bangkok,40.881,4.59,14.188
+SC3,openaq,24,2,FedProx 0.1,Northern Bangkok,36.633,4.567,13.221
+SC3,openaq,24,2,FedProx 0.1,Northern Thonburi,39.516,4.613,14.568
+SC3,openaq,24,2,FedProx 0.1,Southern Bangkok,39.45,4.535,12.683
+SC3,openaq,24,2,FedProx 0.1,Southern Thonburi,27.04,3.838,12.304
+SC3,openaq,24,2,Local,Central Bangkok,30.868,3.965,14.195
+SC3,openaq,24,2,Local,Eastern Bangkok,50.189,4.994,15.109
+SC3,openaq,24,2,Local,Northern Bangkok,42.635,4.918,14.346
+SC3,openaq,24,2,Local,Northern Thonburi,59.915,5.632,17.536
+SC3,openaq,24,2,Local,Southern Bangkok,48.933,5.098,14.585
+SC3,openaq,24,2,Local,Southern Thonburi,28.998,3.693,11.606
+SC3,openaq,24,3,FedProx 0.1,Central Bangkok,22.915,3.541,12.797
+SC3,openaq,24,3,FedProx 0.1,Eastern Bangkok,40.777,4.582,14.175
+SC3,openaq,24,3,FedProx 0.1,Northern Bangkok,34.72,4.426,12.851
+SC3,openaq,24,3,FedProx 0.1,Northern Thonburi,38.992,4.582,14.374
+SC3,openaq,24,3,FedProx 0.1,Southern Bangkok,41.277,4.653,12.984
+SC3,openaq,24,3,FedProx 0.1,Southern Thonburi,25.089,3.656,11.576
+SC3,openaq,24,3,Local,Central Bangkok,28.824,3.992,14.702
+SC3,openaq,24,3,Local,Eastern Bangkok,46.549,4.772,14.486
+SC3,openaq,24,3,Local,Northern Bangkok,41.768,4.849,14.298
+SC3,openaq,24,3,Local,Northern Thonburi,50.334,5.189,16.212
+SC3,openaq,24,3,Local,Southern Bangkok,53.28,5.362,15.271
+SC3,openaq,24,3,Local,Southern Thonburi,29.523,3.85,12.332
+SC3,openaq,24,4,FedProx 0.1,Central Bangkok,22.511,3.513,12.683
+SC3,openaq,24,4,FedProx 0.1,Eastern Bangkok,40.042,4.572,14.129
+SC3,openaq,24,4,FedProx 0.1,Northern Bangkok,35.252,4.483,13.01
+SC3,openaq,24,4,FedProx 0.1,Northern Thonburi,38.445,4.557,14.359
+SC3,openaq,24,4,FedProx 0.1,Southern Bangkok,40.138,4.582,12.798
+SC3,openaq,24,4,FedProx 0.1,Southern Thonburi,24.656,3.605,11.346
+SC3,openaq,24,4,Local,Central Bangkok,26.158,3.814,14.14
+SC3,openaq,24,4,Local,Eastern Bangkok,52.456,5.141,15.642
+SC3,openaq,24,4,Local,Northern Bangkok,43.346,4.865,14.132
+SC3,openaq,24,4,Local,Northern Thonburi,52.743,5.334,16.851
+SC3,openaq,24,4,Local,Southern Bangkok,55.882,5.499,15.692
+SC3,openaq,24,4,Local,Southern Thonburi,26.511,3.629,11.461
+SC3,openaq,24,5,FedProx 0.1,Central Bangkok,22.452,3.499,12.632
+SC3,openaq,24,5,FedProx 0.1,Eastern Bangkok,39.56,4.528,14.001
+SC3,openaq,24,5,FedProx 0.1,Northern Bangkok,35.343,4.478,12.967
+SC3,openaq,24,5,FedProx 0.1,Northern Thonburi,38.704,4.567,14.375
+SC3,openaq,24,5,FedProx 0.1,Southern Bangkok,39.344,4.538,12.686
+SC3,openaq,24,5,FedProx 0.1,Southern Thonburi,25.057,3.624,11.34
+SC3,openaq,24,5,Local,Central Bangkok,26.757,3.863,14.402
+SC3,openaq,24,5,Local,Eastern Bangkok,49.543,4.994,15.299
+SC3,openaq,24,5,Local,Northern Bangkok,39.598,4.711,13.953
+SC3,openaq,24,5,Local,Northern Thonburi,51.499,5.207,16.192
+SC3,openaq,24,5,Local,Southern Bangkok,49.572,5.198,14.941
+SC3,openaq,24,5,Local,Southern Thonburi,25.631,3.52,10.96
+SC4,bma,1,0,FedProx 0.1,Central Bangkok,9.962,2.305,7.58
+SC4,bma,1,0,FedProx 0.1,Eastern Bangkok,14.454,2.72,7.95
+SC4,bma,1,0,FedProx 0.1,Northern Bangkok,18.86,3.201,9.144
+SC4,bma,1,0,FedProx 0.1,Northern Thonburi,9.87,2.311,7.829
+SC4,bma,1,0,FedProx 0.1,Southern Bangkok,10.347,2.287,6.84
+SC4,bma,1,0,FedProx 0.1,Southern Thonburi,11.989,2.498,8.306
+SC4,bma,1,0,Local,Central Bangkok,10.119,2.319,7.583
+SC4,bma,1,0,Local,Eastern Bangkok,14.115,2.681,7.76
+SC4,bma,1,0,Local,Northern Bangkok,19.22,3.118,8.789
+SC4,bma,1,0,Local,Northern Thonburi,9.961,2.31,7.74
+SC4,bma,1,0,Local,Southern Bangkok,10.966,2.34,6.947
+SC4,bma,1,0,Local,Southern Thonburi,12.504,2.513,8.259
+SC4,bma,1,1,FedProx 0.1,Central Bangkok,9.94,2.284,7.417
+SC4,bma,1,1,FedProx 0.1,Eastern Bangkok,14.377,2.697,8.012
+SC4,bma,1,1,FedProx 0.1,Northern Bangkok,18.802,3.145,8.949
+SC4,bma,1,1,FedProx 0.1,Northern Thonburi,9.925,2.315,7.968
+SC4,bma,1,1,FedProx 0.1,Southern Bangkok,10.784,2.277,6.7
+SC4,bma,1,1,FedProx 0.1,Southern Thonburi,11.176,2.4,8.009
+SC4,bma,1,1,Local,Central Bangkok,9.035,2.192,7.203
+SC4,bma,1,1,Local,Eastern Bangkok,13.908,2.639,7.699
+SC4,bma,1,1,Local,Northern Bangkok,18.42,3.012,8.436
+SC4,bma,1,1,Local,Northern Thonburi,8.882,2.181,7.418
+SC4,bma,1,1,Local,Southern Bangkok,10.227,2.193,6.47
+SC4,bma,1,1,Local,Southern Thonburi,11.13,2.378,8.064
+SC4,bma,1,2,FedProx 0.1,Central Bangkok,8.906,2.167,7.142
+SC4,bma,1,2,FedProx 0.1,Eastern Bangkok,14.269,2.671,7.935
+SC4,bma,1,2,FedProx 0.1,Northern Bangkok,15.728,2.879,8.27
+SC4,bma,1,2,FedProx 0.1,Northern Thonburi,8.718,2.176,7.474
+SC4,bma,1,2,FedProx 0.1,Southern Bangkok,10.775,2.28,6.679
+SC4,bma,1,2,FedProx 0.1,Southern Thonburi,11.309,2.413,8.052
+SC4,bma,1,2,Local,Central Bangkok,8.198,2.1,7.033
+SC4,bma,1,2,Local,Eastern Bangkok,13.79,2.61,7.631
+SC4,bma,1,2,Local,Northern Bangkok,14.404,2.689,7.586
+SC4,bma,1,2,Local,Northern Thonburi,8.306,2.11,7.167
+SC4,bma,1,2,Local,Southern Bangkok,10.143,2.192,6.418
+SC4,bma,1,2,Local,Southern Thonburi,11.326,2.408,8.144
+SC4,bma,1,3,FedProx 0.1,Central Bangkok,8.348,2.114,7.072
+SC4,bma,1,3,FedProx 0.1,Eastern Bangkok,14.329,2.677,7.912
+SC4,bma,1,3,FedProx 0.1,Northern Bangkok,16.055,2.911,8.375
+SC4,bma,1,3,FedProx 0.1,Northern Thonburi,8.68,2.177,7.573
+SC4,bma,1,3,FedProx 0.1,Southern Bangkok,11.028,2.307,6.717
+SC4,bma,1,3,FedProx 0.1,Southern Thonburi,11.251,2.404,8.065
+SC4,bma,1,3,Local,Central Bangkok,7.778,2.061,7.013
+SC4,bma,1,3,Local,Eastern Bangkok,13.8,2.61,7.597
+SC4,bma,1,3,Local,Northern Bangkok,14.267,2.683,7.603
+SC4,bma,1,3,Local,Northern Thonburi,8.228,2.116,7.343
+SC4,bma,1,3,Local,Southern Bangkok,10.138,2.187,6.378
+SC4,bma,1,3,Local,Southern Thonburi,11.465,2.438,8.344
+SC4,bma,1,4,FedProx 0.1,Central Bangkok,8.487,2.125,7.016
+SC4,bma,1,4,FedProx 0.1,Eastern Bangkok,14.3,2.675,7.874
+SC4,bma,1,4,FedProx 0.1,Northern Bangkok,17.362,3.038,8.683
+SC4,bma,1,4,FedProx 0.1,Northern Thonburi,9.011,2.232,7.841
+SC4,bma,1,4,FedProx 0.1,Southern Bangkok,10.517,2.247,6.562
+SC4,bma,1,4,FedProx 0.1,Southern Thonburi,11.31,2.414,8.143
+SC4,bma,1,4,Local,Central Bangkok,7.866,2.066,6.961
+SC4,bma,1,4,Local,Eastern Bangkok,13.76,2.609,7.569
+SC4,bma,1,4,Local,Northern Bangkok,15.495,2.811,7.91
+SC4,bma,1,4,Local,Northern Thonburi,8.476,2.17,7.604
+SC4,bma,1,4,Local,Southern Bangkok,9.764,2.142,6.255
+SC4,bma,1,4,Local,Southern Thonburi,11.584,2.47,8.507
+SC4,bma,1,5,FedProx 0.1,Central Bangkok,8.02,2.074,6.886
+SC4,bma,1,5,FedProx 0.1,Eastern Bangkok,14.272,2.674,7.846
+SC4,bma,1,5,FedProx 0.1,Northern Bangkok,18.398,3.136,8.932
+SC4,bma,1,5,FedProx 0.1,Northern Thonburi,9.09,2.242,7.87
+SC4,bma,1,5,FedProx 0.1,Southern Bangkok,10.178,2.204,6.436
+SC4,bma,1,5,FedProx 0.1,Southern Thonburi,11.23,2.404,8.105
+SC4,bma,1,5,Local,Central Bangkok,7.407,2.012,6.852
+SC4,bma,1,5,Local,Eastern Bangkok,13.75,2.614,7.576
+SC4,bma,1,5,Local,Northern Bangkok,16.554,2.907,8.156
+SC4,bma,1,5,Local,Northern Thonburi,8.554,2.175,7.626
+SC4,bma,1,5,Local,Southern Bangkok,9.651,2.115,6.167
+SC4,bma,1,5,Local,Southern Thonburi,11.502,2.464,8.485
+SC4,bma,6,0,FedProx 0.1,Central Bangkok,45.781,4.678,15.004
+SC4,bma,6,0,FedProx 0.1,Eastern Bangkok,65.325,5.514,15.866
+SC4,bma,6,0,FedProx 0.1,Northern Bangkok,71.456,5.928,17.228
+SC4,bma,6,0,FedProx 0.1,Northern Thonburi,45.983,4.593,15.315
+SC4,bma,6,0,FedProx 0.1,Southern Bangkok,49.484,4.756,13.928
+SC4,bma,6,0,FedProx 0.1,Southern Thonburi,49.012,4.801,15.702
+SC4,bma,6,0,Local,Central Bangkok,47.762,4.731,15.231
+SC4,bma,6,0,Local,Eastern Bangkok,65.079,5.405,16.145
+SC4,bma,6,0,Local,Northern Bangkok,77.119,6.105,17.348
+SC4,bma,6,0,Local,Northern Thonburi,45.818,4.651,15.576
+SC4,bma,6,0,Local,Southern Bangkok,50.915,4.772,13.975
+SC4,bma,6,0,Local,Southern Thonburi,48.398,4.876,16.334
+SC4,bma,6,1,FedProx 0.1,Central Bangkok,44.64,4.599,14.61
+SC4,bma,6,1,FedProx 0.1,Eastern Bangkok,63.533,5.351,15.727
+SC4,bma,6,1,FedProx 0.1,Northern Bangkok,78.485,6.337,17.759
+SC4,bma,6,1,FedProx 0.1,Northern Thonburi,45.626,4.548,15.082
+SC4,bma,6,1,FedProx 0.1,Southern Bangkok,51.431,4.845,14.076
+SC4,bma,6,1,FedProx 0.1,Southern Thonburi,47.231,4.663,15.198
+SC4,bma,6,1,Local,Central Bangkok,43.245,4.557,14.913
+SC4,bma,6,1,Local,Eastern Bangkok,70.1,5.678,17.261
+SC4,bma,6,1,Local,Northern Bangkok,77.074,6.019,16.668
+SC4,bma,6,1,Local,Northern Thonburi,47.069,4.682,15.732
+SC4,bma,6,1,Local,Southern Bangkok,50.777,4.759,13.83
+SC4,bma,6,1,Local,Southern Thonburi,46.895,4.824,16.162
+SC4,bma,6,2,FedProx 0.1,Central Bangkok,42.526,4.479,14.419
+SC4,bma,6,2,FedProx 0.1,Eastern Bangkok,64.037,5.373,15.776
+SC4,bma,6,2,FedProx 0.1,Northern Bangkok,69.906,5.935,16.745
+SC4,bma,6,2,FedProx 0.1,Northern Thonburi,45.414,4.536,14.98
+SC4,bma,6,2,FedProx 0.1,Southern Bangkok,52.354,4.903,14.118
+SC4,bma,6,2,FedProx 0.1,Southern Thonburi,47.767,4.699,15.365
+SC4,bma,6,2,Local,Central Bangkok,40.811,4.484,14.934
+SC4,bma,6,2,Local,Eastern Bangkok,72.801,5.75,17.499
+SC4,bma,6,2,Local,Northern Bangkok,68.092,5.696,15.838
+SC4,bma,6,2,Local,Northern Thonburi,45.368,4.552,15.151
+SC4,bma,6,2,Local,Southern Bangkok,51.372,4.83,14.102
+SC4,bma,6,2,Local,Southern Thonburi,47.431,4.857,16.305
+SC4,bma,6,3,FedProx 0.1,Central Bangkok,41.902,4.453,14.493
+SC4,bma,6,3,FedProx 0.1,Eastern Bangkok,63.1,5.331,15.548
+SC4,bma,6,3,FedProx 0.1,Northern Bangkok,70.043,5.95,16.817
+SC4,bma,6,3,FedProx 0.1,Northern Thonburi,45.536,4.552,15.221
+SC4,bma,6,3,FedProx 0.1,Southern Bangkok,52.098,4.896,14.032
+SC4,bma,6,3,FedProx 0.1,Southern Thonburi,48.259,4.72,15.55
+SC4,bma,6,3,Local,Central Bangkok,40.162,4.468,15.027
+SC4,bma,6,3,Local,Eastern Bangkok,68.629,5.597,16.882
+SC4,bma,6,3,Local,Northern Bangkok,67.873,5.696,16.048
+SC4,bma,6,3,Local,Northern Thonburi,46.028,4.659,15.771
+SC4,bma,6,3,Local,Southern Bangkok,53.059,4.908,14.173
+SC4,bma,6,3,Local,Southern Thonburi,48.262,4.93,16.688
+SC4,bma,6,4,FedProx 0.1,Central Bangkok,41.881,4.443,14.309
+SC4,bma,6,4,FedProx 0.1,Eastern Bangkok,62.902,5.334,15.505
+SC4,bma,6,4,FedProx 0.1,Northern Bangkok,72.081,6.067,17.04
+SC4,bma,6,4,FedProx 0.1,Northern Thonburi,45.506,4.556,15.365
+SC4,bma,6,4,FedProx 0.1,Southern Bangkok,51.486,4.855,13.96
+SC4,bma,6,4,FedProx 0.1,Southern Thonburi,48.668,4.733,15.678
+SC4,bma,6,4,Local,Central Bangkok,39.743,4.429,14.721
+SC4,bma,6,4,Local,Eastern Bangkok,66.725,5.5,16.505
+SC4,bma,6,4,Local,Northern Bangkok,71.494,5.822,16.153
+SC4,bma,6,4,Local,Northern Thonburi,45.015,4.622,15.642
+SC4,bma,6,4,Local,Southern Bangkok,50.833,4.793,13.905
+SC4,bma,6,4,Local,Southern Thonburi,48.404,4.938,16.822
+SC4,bma,6,5,FedProx 0.1,Central Bangkok,40.349,4.362,14.114
+SC4,bma,6,5,FedProx 0.1,Eastern Bangkok,62.169,5.28,15.281
+SC4,bma,6,5,FedProx 0.1,Northern Bangkok,73.966,6.182,17.299
+SC4,bma,6,5,FedProx 0.1,Northern Thonburi,45.186,4.544,15.371
+SC4,bma,6,5,FedProx 0.1,Southern Bangkok,49.781,4.759,13.67
+SC4,bma,6,5,FedProx 0.1,Southern Thonburi,48.13,4.706,15.67
+SC4,bma,6,5,Local,Central Bangkok,38.466,4.369,14.568
+SC4,bma,6,5,Local,Eastern Bangkok,66.631,5.466,16.346
+SC4,bma,6,5,Local,Northern Bangkok,73.716,5.904,16.218
+SC4,bma,6,5,Local,Northern Thonburi,42.736,4.491,15.147
+SC4,bma,6,5,Local,Southern Bangkok,47.99,4.653,13.505
+SC4,bma,6,5,Local,Southern Thonburi,48.727,4.931,16.719
+SC4,bma,24,0,FedProx 0.1,Central Bangkok,75.236,6.349,21.198
+SC4,bma,24,0,FedProx 0.1,Eastern Bangkok,122.027,7.829,23.04
+SC4,bma,24,0,FedProx 0.1,Northern Bangkok,125.017,8.235,22.916
+SC4,bma,24,0,FedProx 0.1,Northern Thonburi,78.959,6.45,22.148
+SC4,bma,24,0,FedProx 0.1,Southern Bangkok,91.411,6.746,19.872
+SC4,bma,24,0,FedProx 0.1,Southern Thonburi,84.645,6.662,22.312
+SC4,bma,24,0,Local,Central Bangkok,79.267,6.532,22.019
+SC4,bma,24,0,Local,Eastern Bangkok,137.348,8.282,24.145
+SC4,bma,24,0,Local,Northern Bangkok,128.635,8.169,23.063
+SC4,bma,24,0,Local,Northern Thonburi,81.394,6.549,22.797
+SC4,bma,24,0,Local,Southern Bangkok,98.422,7.015,20.489
+SC4,bma,24,0,Local,Southern Thonburi,85.57,6.788,23.414
+SC4,bma,24,1,FedProx 0.1,Central Bangkok,73.276,6.236,20.456
+SC4,bma,24,1,FedProx 0.1,Eastern Bangkok,121.552,7.783,22.93
+SC4,bma,24,1,FedProx 0.1,Northern Bangkok,122.948,8.125,22.55
+SC4,bma,24,1,FedProx 0.1,Northern Thonburi,79.963,6.515,22.382
+SC4,bma,24,1,FedProx 0.1,Southern Bangkok,92.604,6.75,19.575
+SC4,bma,24,1,FedProx 0.1,Southern Thonburi,84.042,6.678,22.847
+SC4,bma,24,1,Local,Central Bangkok,76.066,6.461,21.998
+SC4,bma,24,1,Local,Eastern Bangkok,127.601,7.96,23.548
+SC4,bma,24,1,Local,Northern Bangkok,129.618,8.111,22.793
+SC4,bma,24,1,Local,Northern Thonburi,87.84,6.927,24.346
+SC4,bma,24,1,Local,Southern Bangkok,101.777,7.152,20.741
+SC4,bma,24,1,Local,Southern Thonburi,84.714,6.754,23.311
+SC4,bma,24,2,FedProx 0.1,Central Bangkok,72.951,6.242,20.732
+SC4,bma,24,2,FedProx 0.1,Eastern Bangkok,124.566,7.909,23.386
+SC4,bma,24,2,FedProx 0.1,Northern Bangkok,118.789,7.978,22.256
+SC4,bma,24,2,FedProx 0.1,Northern Thonburi,78.643,6.442,22.088
+SC4,bma,24,2,FedProx 0.1,Southern Bangkok,94.251,6.802,19.51
+SC4,bma,24,2,FedProx 0.1,Southern Thonburi,84.58,6.713,22.954
+SC4,bma,24,2,Local,Central Bangkok,76.897,6.521,22.292
+SC4,bma,24,2,Local,Eastern Bangkok,127.646,8.033,23.876
+SC4,bma,24,2,Local,Northern Bangkok,137.106,8.246,22.739
+SC4,bma,24,2,Local,Northern Thonburi,84.775,6.712,23.238
+SC4,bma,24,2,Local,Southern Bangkok,98.078,7.03,20.462
+SC4,bma,24,2,Local,Southern Thonburi,83.297,6.727,23.398
+SC4,bma,24,3,FedProx 0.1,Central Bangkok,72.084,6.216,20.804
+SC4,bma,24,3,FedProx 0.1,Eastern Bangkok,125.374,7.959,23.507
+SC4,bma,24,3,FedProx 0.1,Northern Bangkok,117.369,7.942,22.26
+SC4,bma,24,3,FedProx 0.1,Northern Thonburi,79.662,6.49,22.358
+SC4,bma,24,3,FedProx 0.1,Southern Bangkok,94.991,6.824,19.491
+SC4,bma,24,3,FedProx 0.1,Southern Thonburi,86.071,6.791,23.445
+SC4,bma,24,3,Local,Central Bangkok,75.797,6.471,22.195
+SC4,bma,24,3,Local,Eastern Bangkok,124.387,7.94,23.622
+SC4,bma,24,3,Local,Northern Bangkok,125.385,7.993,22.533
+SC4,bma,24,3,Local,Northern Thonburi,85.167,6.772,23.585
+SC4,bma,24,3,Local,Southern Bangkok,101.636,7.12,20.322
+SC4,bma,24,3,Local,Southern Thonburi,82.205,6.697,23.254
+SC4,bma,24,4,FedProx 0.1,Central Bangkok,72.478,6.211,20.555
+SC4,bma,24,4,FedProx 0.1,Eastern Bangkok,121.901,7.858,23.104
+SC4,bma,24,4,FedProx 0.1,Northern Bangkok,118.527,7.996,22.318
+SC4,bma,24,4,FedProx 0.1,Northern Thonburi,80.389,6.533,22.684
+SC4,bma,24,4,FedProx 0.1,Southern Bangkok,94.671,6.798,19.462
+SC4,bma,24,4,FedProx 0.1,Southern Thonburi,86.688,6.821,23.629
+SC4,bma,24,4,Local,Central Bangkok,78.446,6.585,22.417
+SC4,bma,24,4,Local,Eastern Bangkok,124.11,7.926,23.422
+SC4,bma,24,4,Local,Northern Bangkok,127.163,8.03,22.43
+SC4,bma,24,4,Local,Northern Thonburi,85.482,6.842,23.868
+SC4,bma,24,4,Local,Southern Bangkok,96.605,6.957,20.156
+SC4,bma,24,4,Local,Southern Thonburi,85.97,6.885,24.166
+SC4,bma,24,5,FedProx 0.1,Central Bangkok,72.028,6.193,20.58
+SC4,bma,24,5,FedProx 0.1,Eastern Bangkok,123.782,7.924,23.231
+SC4,bma,24,5,FedProx 0.1,Northern Bangkok,119.006,8.0,22.243
+SC4,bma,24,5,FedProx 0.1,Northern Thonburi,81.042,6.557,22.792
+SC4,bma,24,5,FedProx 0.1,Southern Bangkok,93.414,6.741,19.342
+SC4,bma,24,5,FedProx 0.1,Southern Thonburi,85.967,6.783,23.501
+SC4,bma,24,5,Local,Central Bangkok,76.435,6.5,22.202
+SC4,bma,24,5,Local,Eastern Bangkok,126.646,7.968,23.442
+SC4,bma,24,5,Local,Northern Bangkok,130.533,8.145,22.609
+SC4,bma,24,5,Local,Northern Thonburi,83.241,6.742,23.519
+SC4,bma,24,5,Local,Southern Bangkok,98.579,6.982,20.077
+SC4,bma,24,5,Local,Southern Thonburi,86.127,6.908,24.298
+SC4,openaq,1,0,FedProx 0.1,Central Bangkok,1.409,0.88,3.328
+SC4,openaq,1,0,FedProx 0.1,Eastern Bangkok,2.53,1.068,3.392
+SC4,openaq,1,0,FedProx 0.1,Northern Bangkok,4.012,1.531,4.556
+SC4,openaq,1,0,FedProx 0.1,Northern Thonburi,3.589,1.272,3.954
+SC4,openaq,1,0,FedProx 0.1,Southern Bangkok,2.144,1.111,3.495
+SC4,openaq,1,0,FedProx 0.1,Southern Thonburi,1.92,0.979,3.189
+SC4,openaq,1,0,Local,Central Bangkok,1.368,0.805,2.769
+SC4,openaq,1,0,Local,Eastern Bangkok,2.977,1.042,3.156
+SC4,openaq,1,0,Local,Northern Bangkok,2.877,1.106,3.19
+SC4,openaq,1,0,Local,Northern Thonburi,4.634,1.438,4.258
+SC4,openaq,1,0,Local,Southern Bangkok,2.834,1.116,3.258
+SC4,openaq,1,0,Local,Southern Thonburi,5.109,1.419,4.388
+SC4,openaq,1,1,FedProx 0.1,Central Bangkok,1.785,0.983,3.664
+SC4,openaq,1,1,FedProx 0.1,Eastern Bangkok,2.582,1.083,3.674
+SC4,openaq,1,1,FedProx 0.1,Northern Bangkok,5.228,1.762,5.239
+SC4,openaq,1,1,FedProx 0.1,Northern Thonburi,4.15,1.402,4.338
+SC4,openaq,1,1,FedProx 0.1,Southern Bangkok,3.003,1.354,4.039
+SC4,openaq,1,1,FedProx 0.1,Southern Thonburi,2.528,1.11,3.446
+SC4,openaq,1,1,Local,Central Bangkok,2.762,1.157,4.154
+SC4,openaq,1,1,Local,Eastern Bangkok,4.301,1.395,4.64
+SC4,openaq,1,1,Local,Northern Bangkok,4.338,1.302,3.943
+SC4,openaq,1,1,Local,Northern Thonburi,3.948,1.3,3.928
+SC4,openaq,1,1,Local,Southern Bangkok,4.58,1.47,4.387
+SC4,openaq,1,1,Local,Southern Thonburi,1.534,0.848,2.788
+SC4,openaq,1,2,FedProx 0.1,Central Bangkok,1.513,0.92,3.571
+SC4,openaq,1,2,FedProx 0.1,Eastern Bangkok,2.7,1.12,3.824
+SC4,openaq,1,2,FedProx 0.1,Northern Bangkok,4.556,1.674,5.036
+SC4,openaq,1,2,FedProx 0.1,Northern Thonburi,4.419,1.476,4.566
+SC4,openaq,1,2,FedProx 0.1,Southern Bangkok,3.073,1.349,4.002
+SC4,openaq,1,2,FedProx 0.1,Southern Thonburi,2.395,1.09,3.385
+SC4,openaq,1,2,Local,Central Bangkok,1.473,0.947,3.674
+SC4,openaq,1,2,Local,Eastern Bangkok,2.514,1.074,3.585
+SC4,openaq,1,2,Local,Northern Bangkok,7.828,1.893,5.93
+SC4,openaq,1,2,Local,Northern Thonburi,3.9,1.324,4.058
+SC4,openaq,1,2,Local,Southern Bangkok,2.083,1.006,3.035
+SC4,openaq,1,2,Local,Southern Thonburi,1.654,0.913,3.081
+SC4,openaq,1,3,FedProx 0.1,Central Bangkok,1.473,0.924,3.681
+SC4,openaq,1,3,FedProx 0.1,Eastern Bangkok,2.618,1.096,3.688
+SC4,openaq,1,3,FedProx 0.1,Northern Bangkok,4.239,1.59,4.826
+SC4,openaq,1,3,FedProx 0.1,Northern Thonburi,4.132,1.432,4.489
+SC4,openaq,1,3,FedProx 0.1,Southern Bangkok,3.328,1.421,4.199
+SC4,openaq,1,3,FedProx 0.1,Southern Thonburi,2.185,1.033,3.25
+SC4,openaq,1,3,Local,Central Bangkok,3.21,1.389,5.467
+SC4,openaq,1,3,Local,Eastern Bangkok,2.69,1.015,3.179
+SC4,openaq,1,3,Local,Northern Bangkok,2.228,0.985,2.953
+SC4,openaq,1,3,Local,Northern Thonburi,3.701,1.278,3.897
+SC4,openaq,1,3,Local,Southern Bangkok,2.478,1.091,3.18
+SC4,openaq,1,3,Local,Southern Thonburi,1.4,0.808,2.685
+SC4,openaq,1,4,FedProx 0.1,Central Bangkok,1.334,0.865,3.4
+SC4,openaq,1,4,FedProx 0.1,Eastern Bangkok,2.667,1.103,3.691
+SC4,openaq,1,4,FedProx 0.1,Northern Bangkok,4.574,1.646,4.951
+SC4,openaq,1,4,FedProx 0.1,Northern Thonburi,4.056,1.415,4.459
+SC4,openaq,1,4,FedProx 0.1,Southern Bangkok,3.018,1.326,3.92
+SC4,openaq,1,4,FedProx 0.1,Southern Thonburi,2.073,1.001,3.17
+SC4,openaq,1,4,Local,Central Bangkok,1.321,0.916,3.578
+SC4,openaq,1,4,Local,Eastern Bangkok,3.005,1.133,3.693
+SC4,openaq,1,4,Local,Northern Bangkok,2.315,1.017,3.097
+SC4,openaq,1,4,Local,Northern Thonburi,3.616,1.259,3.876
+SC4,openaq,1,4,Local,Southern Bangkok,4.974,1.49,4.297
+SC4,openaq,1,4,Local,Southern Thonburi,1.588,0.901,3.141
+SC4,openaq,1,5,FedProx 0.1,Central Bangkok,1.285,0.847,3.328
+SC4,openaq,1,5,FedProx 0.1,Eastern Bangkok,2.642,1.094,3.651
+SC4,openaq,1,5,FedProx 0.1,Northern Bangkok,4.724,1.684,5.071
+SC4,openaq,1,5,FedProx 0.1,Northern Thonburi,4.027,1.407,4.413
+SC4,openaq,1,5,FedProx 0.1,Southern Bangkok,3.037,1.325,3.901
+SC4,openaq,1,5,FedProx 0.1,Southern Thonburi,2.042,0.995,3.149
+SC4,openaq,1,5,Local,Central Bangkok,6.097,1.613,6.233
+SC4,openaq,1,5,Local,Eastern Bangkok,3.521,1.224,3.902
+SC4,openaq,1,5,Local,Northern Bangkok,2.107,1.028,3.159
+SC4,openaq,1,5,Local,Northern Thonburi,4.562,1.465,4.554
+SC4,openaq,1,5,Local,Southern Bangkok,2.365,1.069,3.172
+SC4,openaq,1,5,Local,Southern Thonburi,2.078,1.026,3.485
+SC4,openaq,6,0,FedProx 0.1,Central Bangkok,7.446,1.978,6.917
+SC4,openaq,6,0,FedProx 0.1,Eastern Bangkok,12.632,2.421,7.415
+SC4,openaq,6,0,FedProx 0.1,Northern Bangkok,12.507,2.581,7.709
+SC4,openaq,6,0,FedProx 0.1,Northern Thonburi,16.65,2.846,8.657
+SC4,openaq,6,0,FedProx 0.1,Southern Bangkok,9.726,2.256,6.689
+SC4,openaq,6,0,FedProx 0.1,Southern Thonburi,9.193,2.175,6.8
+SC4,openaq,6,0,Local,Central Bangkok,6.106,1.723,6.11
+SC4,openaq,6,0,Local,Eastern Bangkok,21.76,2.974,9.388
+SC4,openaq,6,0,Local,Northern Bangkok,10.293,2.253,6.563
+SC4,openaq,6,0,Local,Northern Thonburi,18.992,2.903,8.714
+SC4,openaq,6,0,Local,Southern Bangkok,9.609,2.084,6.298
+SC4,openaq,6,0,Local,Southern Thonburi,5.802,1.709,5.561
+SC4,openaq,6,1,FedProx 0.1,Central Bangkok,7.631,1.948,6.862
+SC4,openaq,6,1,FedProx 0.1,Eastern Bangkok,11.988,2.284,7.16
+SC4,openaq,6,1,FedProx 0.1,Northern Bangkok,17.312,3.097,8.939
+SC4,openaq,6,1,FedProx 0.1,Northern Thonburi,16.345,2.825,8.518
+SC4,openaq,6,1,FedProx 0.1,Southern Bangkok,11.122,2.488,7.273
+SC4,openaq,6,1,FedProx 0.1,Southern Thonburi,8.692,2.086,6.35
+SC4,openaq,6,1,Local,Central Bangkok,5.326,1.613,5.669
+SC4,openaq,6,1,Local,Eastern Bangkok,10.529,2.047,6.276
+SC4,openaq,6,1,Local,Northern Bangkok,7.91,1.977,5.826
+SC4,openaq,6,1,Local,Northern Thonburi,18.949,2.952,8.956
+SC4,openaq,6,1,Local,Southern Bangkok,6.941,1.828,5.36
+SC4,openaq,6,1,Local,Southern Thonburi,3.674,1.373,4.411
+SC4,openaq,6,2,FedProx 0.1,Central Bangkok,6.715,1.879,6.848
+SC4,openaq,6,2,FedProx 0.1,Eastern Bangkok,12.256,2.327,7.328
+SC4,openaq,6,2,FedProx 0.1,Northern Bangkok,14.952,2.926,8.55
+SC4,openaq,6,2,FedProx 0.1,Northern Thonburi,18.359,3.067,9.297
+SC4,openaq,6,2,FedProx 0.1,Southern Bangkok,11.937,2.598,7.547
+SC4,openaq,6,2,FedProx 0.1,Southern Thonburi,8.728,2.135,6.555
+SC4,openaq,6,2,Local,Central Bangkok,5.645,1.743,6.414
+SC4,openaq,6,2,Local,Eastern Bangkok,10.618,2.076,6.407
+SC4,openaq,6,2,Local,Northern Bangkok,7.142,1.969,5.914
+SC4,openaq,6,2,Local,Northern Thonburi,19.577,3.009,9.289
+SC4,openaq,6,2,Local,Southern Bangkok,6.282,1.762,5.186
+SC4,openaq,6,2,Local,Southern Thonburi,3.658,1.372,4.406
+SC4,openaq,6,3,FedProx 0.1,Central Bangkok,6.771,1.924,7.124
+SC4,openaq,6,3,FedProx 0.1,Eastern Bangkok,12.311,2.33,7.272
+SC4,openaq,6,3,FedProx 0.1,Northern Bangkok,14.111,2.829,8.32
+SC4,openaq,6,3,FedProx 0.1,Northern Thonburi,18.06,3.053,9.308
+SC4,openaq,6,3,FedProx 0.1,Southern Bangkok,11.659,2.586,7.539
+SC4,openaq,6,3,FedProx 0.1,Southern Thonburi,7.87,2.007,6.15
+SC4,openaq,6,3,Local,Central Bangkok,6.186,1.89,7.054
+SC4,openaq,6,3,Local,Eastern Bangkok,9.953,2.023,6.226
+SC4,openaq,6,3,Local,Northern Bangkok,6.318,1.793,5.369
+SC4,openaq,6,3,Local,Northern Thonburi,17.896,2.89,8.953
+SC4,openaq,6,3,Local,Southern Bangkok,7.236,1.955,5.787
+SC4,openaq,6,3,Local,Southern Thonburi,4.66,1.599,5.24
+SC4,openaq,6,4,FedProx 0.1,Central Bangkok,6.661,1.876,6.872
+SC4,openaq,6,4,FedProx 0.1,Eastern Bangkok,12.022,2.302,7.189
+SC4,openaq,6,4,FedProx 0.1,Northern Bangkok,14.638,2.866,8.39
+SC4,openaq,6,4,FedProx 0.1,Northern Thonburi,17.609,2.98,9.064
+SC4,openaq,6,4,FedProx 0.1,Southern Bangkok,11.35,2.534,7.366
+SC4,openaq,6,4,FedProx 0.1,Southern Thonburi,7.667,1.984,6.089
+SC4,openaq,6,4,Local,Central Bangkok,5.871,1.79,6.657
+SC4,openaq,6,4,Local,Eastern Bangkok,9.713,1.979,6.08
+SC4,openaq,6,4,Local,Northern Bangkok,6.604,1.815,5.395
+SC4,openaq,6,4,Local,Northern Thonburi,18.325,2.941,9.116
+SC4,openaq,6,4,Local,Southern Bangkok,7.305,1.899,5.52
+SC4,openaq,6,4,Local,Southern Thonburi,3.866,1.431,4.622
+SC4,openaq,6,5,FedProx 0.1,Central Bangkok,6.581,1.874,6.878
+SC4,openaq,6,5,FedProx 0.1,Eastern Bangkok,12.508,2.359,7.339
+SC4,openaq,6,5,FedProx 0.1,Northern Bangkok,15.019,2.913,8.543
+SC4,openaq,6,5,FedProx 0.1,Northern Thonburi,17.859,3.0,9.117
+SC4,openaq,6,5,FedProx 0.1,Southern Bangkok,11.513,2.543,7.348
+SC4,openaq,6,5,FedProx 0.1,Southern Thonburi,7.709,1.985,6.083
+SC4,openaq,6,5,Local,Central Bangkok,5.855,1.809,6.7
+SC4,openaq,6,5,Local,Eastern Bangkok,10.134,2.028,6.256
+SC4,openaq,6,5,Local,Northern Bangkok,6.372,1.817,5.419
+SC4,openaq,6,5,Local,Northern Thonburi,16.913,2.797,8.539
+SC4,openaq,6,5,Local,Southern Bangkok,6.27,1.754,5.116
+SC4,openaq,6,5,Local,Southern Thonburi,4.235,1.52,5.004
+SC4,openaq,24,0,FedProx 0.1,Central Bangkok,24.557,3.644,13.077
+SC4,openaq,24,0,FedProx 0.1,Eastern Bangkok,37.476,4.373,13.568
+SC4,openaq,24,0,FedProx 0.1,Northern Bangkok,38.389,4.669,13.445
+SC4,openaq,24,0,FedProx 0.1,Northern Thonburi,36.629,4.413,13.901
+SC4,openaq,24,0,FedProx 0.1,Southern Bangkok,36.36,4.289,12.162
+SC4,openaq,24,0,FedProx 0.1,Southern Thonburi,30.644,4.064,12.71
+SC4,openaq,24,0,Local,Central Bangkok,28.792,4.005,14.325
+SC4,openaq,24,0,Local,Eastern Bangkok,51.524,5.096,15.344
+SC4,openaq,24,0,Local,Northern Bangkok,45.992,5.04,14.732
+SC4,openaq,24,0,Local,Northern Thonburi,58.793,5.539,17.185
+SC4,openaq,24,0,Local,Southern Bangkok,47.231,5.014,14.512
+SC4,openaq,24,0,Local,Southern Thonburi,34.117,4.19,13.018
+SC4,openaq,24,1,FedProx 0.1,Central Bangkok,21.978,3.481,12.38
+SC4,openaq,24,1,FedProx 0.1,Eastern Bangkok,38.687,4.428,13.642
+SC4,openaq,24,1,FedProx 0.1,Northern Bangkok,39.02,4.694,13.411
+SC4,openaq,24,1,FedProx 0.1,Northern Thonburi,37.256,4.484,14.076
+SC4,openaq,24,1,FedProx 0.1,Southern Bangkok,40.576,4.659,13.11
+SC4,openaq,24,1,FedProx 0.1,Southern Thonburi,23.805,3.529,11.028
+SC4,openaq,24,1,Local,Central Bangkok,28.307,3.924,14.504
+SC4,openaq,24,1,Local,Eastern Bangkok,54.638,5.105,15.351
+SC4,openaq,24,1,Local,Northern Bangkok,44.494,5.044,14.576
+SC4,openaq,24,1,Local,Northern Thonburi,62.001,5.651,17.679
+SC4,openaq,24,1,Local,Southern Bangkok,45.698,4.994,14.376
+SC4,openaq,24,1,Local,Southern Thonburi,31.004,3.854,11.848
+SC4,openaq,24,2,FedProx 0.1,Central Bangkok,21.295,3.439,12.489
+SC4,openaq,24,2,FedProx 0.1,Eastern Bangkok,39.189,4.474,13.886
+SC4,openaq,24,2,FedProx 0.1,Northern Bangkok,36.545,4.556,13.095
+SC4,openaq,24,2,FedProx 0.1,Northern Thonburi,37.93,4.51,14.169
+SC4,openaq,24,2,FedProx 0.1,Southern Bangkok,41.366,4.665,13.018
+SC4,openaq,24,2,FedProx 0.1,Southern Thonburi,25.074,3.632,11.341
+SC4,openaq,24,2,Local,Central Bangkok,26.995,3.901,14.6
+SC4,openaq,24,2,Local,Eastern Bangkok,49.418,4.876,14.723
+SC4,openaq,24,2,Local,Northern Bangkok,50.391,5.295,15.182
+SC4,openaq,24,2,Local,Northern Thonburi,61.331,5.672,17.698
+SC4,openaq,24,2,Local,Southern Bangkok,50.93,5.294,15.384
+SC4,openaq,24,2,Local,Southern Thonburi,30.221,3.788,11.595
+SC4,openaq,24,3,FedProx 0.1,Central Bangkok,22.118,3.502,12.774
+SC4,openaq,24,3,FedProx 0.1,Eastern Bangkok,40.136,4.558,14.119
+SC4,openaq,24,3,FedProx 0.1,Northern Bangkok,34.995,4.444,12.863
+SC4,openaq,24,3,FedProx 0.1,Northern Thonburi,38.618,4.569,14.362
+SC4,openaq,24,3,FedProx 0.1,Southern Bangkok,41.803,4.67,13.01
+SC4,openaq,24,3,FedProx 0.1,Southern Thonburi,24.91,3.636,11.436
+SC4,openaq,24,3,Local,Central Bangkok,28.679,3.95,14.513
+SC4,openaq,24,3,Local,Eastern Bangkok,50.579,4.971,15.0
+SC4,openaq,24,3,Local,Northern Bangkok,38.032,4.597,13.391
+SC4,openaq,24,3,Local,Northern Thonburi,55.546,5.369,16.75
+SC4,openaq,24,3,Local,Southern Bangkok,51.431,5.287,15.111
+SC4,openaq,24,3,Local,Southern Thonburi,31.029,3.933,12.477
+SC4,openaq,24,4,FedProx 0.1,Central Bangkok,22.591,3.506,12.635
+SC4,openaq,24,4,FedProx 0.1,Eastern Bangkok,38.457,4.472,13.884
+SC4,openaq,24,4,FedProx 0.1,Northern Bangkok,34.921,4.452,12.886
+SC4,openaq,24,4,FedProx 0.1,Northern Thonburi,38.782,4.571,14.41
+SC4,openaq,24,4,FedProx 0.1,Southern Bangkok,40.253,4.59,12.826
+SC4,openaq,24,4,FedProx 0.1,Southern Thonburi,25.286,3.654,11.482
+SC4,openaq,24,4,Local,Central Bangkok,25.668,3.794,14.058
+SC4,openaq,24,4,Local,Eastern Bangkok,51.557,5.045,15.425
+SC4,openaq,24,4,Local,Northern Bangkok,41.722,4.766,13.871
+SC4,openaq,24,4,Local,Northern Thonburi,58.684,5.519,17.135
+SC4,openaq,24,4,Local,Southern Bangkok,50.573,5.177,14.863
+SC4,openaq,24,4,Local,Southern Thonburi,27.741,3.689,11.512
+SC4,openaq,24,5,FedProx 0.1,Central Bangkok,22.562,3.509,12.654
+SC4,openaq,24,5,FedProx 0.1,Eastern Bangkok,39.303,4.519,13.973
+SC4,openaq,24,5,FedProx 0.1,Northern Bangkok,35.22,4.465,12.91
+SC4,openaq,24,5,FedProx 0.1,Northern Thonburi,39.016,4.584,14.424
+SC4,openaq,24,5,FedProx 0.1,Southern Bangkok,39.499,4.551,12.733
+SC4,openaq,24,5,FedProx 0.1,Southern Thonburi,25.148,3.629,11.337
+SC4,openaq,24,5,Local,Central Bangkok,26.779,3.873,14.384
+SC4,openaq,24,5,Local,Eastern Bangkok,53.394,5.19,15.805
+SC4,openaq,24,5,Local,Northern Bangkok,41.085,4.814,14.192
+SC4,openaq,24,5,Local,Northern Thonburi,48.604,5.066,15.638
+SC4,openaq,24,5,Local,Southern Bangkok,50.156,5.165,14.76
+SC4,openaq,24,5,Local,Southern Thonburi,26.057,3.613,11.206

@@ -1,0 +1,38 @@
+# Data (private) and generated outputs: never commit
+*.npz
+*.npy
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.json
+data/
+prepared*/
+raw/
+windowed*/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+
+# Logs and results
+*.log
+*.png
+*.pdf
+results*/
+
+# Final thesis results (metrics only, no raw data) ARE published
+!results/
+!results/**/*.csv
+!results/**/*.png
+
+# Secrets
+.env
+*.key
+
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
